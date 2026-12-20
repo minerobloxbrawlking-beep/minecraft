@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "slingring",
+  "version": "${version}",
+  "name": "Doctor Strange Sling Ring",
+  "description": "Spawn circular see-through Doctor Strange portals between any two spots (even across dimensions!) with swirling orange particles, powered by Immersive Portals.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "icon": "assets/slingring/textures/item/sling_ring.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.slingring.SlingRingMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "imm_ptl_core": "*"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "item.slingring.sling_ring": "Sling Ring",
+  "item.slingring.sling_ring.tooltip1": "Right-click to mark Portal A, then Right-click elsewhere to open a circle portal!",
+  "item.slingring.sling_ring.tooltip2": "Shift + Right-click to cancel anchor or close your active portals."
+}
